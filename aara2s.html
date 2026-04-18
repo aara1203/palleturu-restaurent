@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Palleturu Garden Restaurant</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5') no-repeat center/cover;
+    color:white;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.85);
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 40px;
+}
+
+header h1{
+    color:#ffcc70;
+}
+
+nav a{
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.hero h2{
+    font-size:45px;
+}
+
+.btn{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#ffcc70;
+    border:none;
+    cursor:pointer;
+}
+
+/* MENU */
+#menu{
+    padding:50px 20px;
+    background:rgba(0,0,0,0.95);
+}
+
+#menu h2{
+    text-align:center;
+    color:#ffcc70;
+    margin-bottom:30px;
+}
+
+.category{
+    margin-bottom:30px;
+}
+
+.category h3{
+    color:#ffaa00;
+    margin-bottom:10px;
+}
+
+.item{
+    display:flex;
+    justify-content:space-between;
+    border-bottom:1px solid #444;
+    padding:8px 0;
+}
+
+/* LOCATION */
+#location{
+    padding:40px;
+    text-align:center;
+    background:#111;
+}
+
+#location h2{
+    color:#ffcc70;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    display:block;
+    margin:20px auto;
+    width:fit-content;
+    background:#25D366;
+    padding:12px 20px;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay">
+
+<header>
+<h1>Palleturu Garden Restaurant</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#menu">Menu</a>
+<a href="#location">Location</a>
+</nav>
+</header>
+
+<div class="hero">
+<h2>Welcome to Palleturu</h2>
+<button class="btn" onclick="document.getElementById('menu').scrollIntoView()">View Menu</button>
+</div>
+
+<!-- MENU -->
+<section id="menu">
+<h2>Our Menu</h2>
+
+<div class="category"><h3>MUTTON</h3>
+<div class="item"><span>Pottel Kunda Biryani</span><span>₹250</span></div>
+<div class="item"><span>Pottel Biryani Family Pack</span><span>₹500</span></div>
+<div class="item"><span>Pottel Mamsam Kura</span><span>₹250</span></div>
+<div class="item"><span>Golinchina Pottel Mamsam</span><span>₹260</span></div>
+<div class="item"><span>Miriyala Mamsam Dry</span><span>₹260</span></div>
+<div class="item"><span>Thalakaya Kura</span><span>₹200</span></div>
+<div class="item"><span>Boti Fry</span><span>₹160</span></div>
+</div>
+
+<div class="category"><h3>CHICKEN</h3>
+<div class="item"><span>Chicken Kunda Biryani</span><span>₹200</span></div>
+<div class="item"><span>Chicken Family Pack</span><span>₹400</span></div>
+<div class="item"><span>Kodi Kura</span><span>₹200</span></div>
+<div class="item"><span>Miriyala Kodi Dry</span><span>₹200</span></div>
+<div class="item"><span>Chicken Fry</span><span>₹200</span></div>
+<div class="item"><span>Boneless Chicken Biryani</span><span>₹230</span></div>
+<div class="item"><span>Boneless Kodi Kura</span><span>₹230</span></div>
+<div class="item"><span>Ankapur Natu Kodi Kura</span><span>₹250</span></div>
+</div>
+
+<div class="category"><h3>STARTERS</h3>
+<div class="item"><span>Veg Manchuria / Chilly / 65</span><span>₹180</span></div>
+<div class="item"><span>Paneer Manchuria / Chilly / 65</span><span>₹200</span></div>
+<div class="item"><span>Egg Manchuria / Chilly / 65</span><span>₹200</span></div>
+<div class="item"><span>Chicken Manchuria / Chilly / 65</span><span>₹220</span></div>
+<div class="item"><span>Chicken Majestic / Pepper</span><span>₹240</span></div>
+<div class="item"><span>Fish Apollo / Chilly / Pepper</span><span>₹260</span></div>
+<div class="item"><span>Loose Chilly Prawns / Pepper</span><span>₹260</span></div>
+</div>
+
+<div class="category"><h3>FISH / PRAWNS</h3>
+<div class="item"><span>Korameenu Pulusu</span><span>₹260</span></div>
+<div class="item"><span>Tawa Fish</span><span>₹250</span></div>
+<div class="item"><span>Fish Curry</span><span>₹260</span></div>
+<div class="item"><span>Prawns Fry</span><span>₹260</span></div>
+<div class="item"><span>Prawns Curry</span><span>₹250</span></div>
+</div>
+
+<div class="category"><h3>CURRIES</h3>
+<div class="item"><span>Mix Veg Curry</span><span>₹170</span></div>
+<div class="item"><span>Palak Paneer</span><span>₹200</span></div>
+<div class="item"><span>Paneer Butter Masala</span><span>₹200</span></div>
+<div class="item"><span>Dal Fry</span><span>₹140</span></div>
+<div class="item"><span>Egg Curry / Masala</span><span>₹180</span></div>
+<div class="item"><span>Chicken Saagwala</span><span>₹220</span></div>
+<div class="item"><span>Butter Chicken</span><span>₹220</span></div>
+<div class="item"><span>Ginger Chicken</span><span>₹220</span></div>
+<div class="item"><span>Kadai Chicken</span><span>₹220</span></div>
+</div>
+
+<div class="category"><h3>RICE</h3>
+<div class="item"><span>Veg Biryani</span><span>₹160</span></div>
+<div class="item"><span>Paneer Biryani</span><span>₹180</span></div>
+<div class="item"><span>Egg Biryani</span><span>₹180</span></div>
+<div class="item"><span>Fish Biryani</span><span>₹240</span></div>
+<div class="item"><span>Prawns Biryani</span><span>₹240</span></div>
+<div class="item"><span>Fried Rice</span><span>₹130 / ₹140 / ₹160</span></div>
+<div class="item"><span>Curd Rice</span><span>₹100</span></div>
+<div class="item"><span>White Rice</span><span>₹60</span></div>
+</div>
+
+<div class="category"><h3>TANDOORI</h3>
+<div class="item"><span>Roti / Butter Roti</span><span>₹20 / ₹25</span></div>
+<div class="item"><span>Nan / Butter Nan</span><span>₹30 / ₹35</span></div>
+<div class="item"><span>Tangidi Kabab / Malai Tangidi</span><span>₹150 / ₹160</span></div>
+<div class="item"><span>Chicken Tikka / Malai Tikka</span><span>₹220 / ₹230</span></div>
+<div class="item"><span>Tandoori Chicken</span><span>₹240</span></div>
+</div>
+
+<div class="category"><h3>SOUPS</h3>
+<div class="item"><span>Veg Soups</span><span>₹80</span></div>
+<div class="item"><span>Chicken Soups</span><span>₹100</span></div>
+</div>
+
+<div class="category"><h3>BEVERAGES</h3>
+<div class="item"><span>Soft Drinks / Water / Ice Creams</span><span>-</span></div>
+</div>
+
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+<h2>📍 Location</h2>
+
+<p>
+Near Padmanayak Function Hall,<br>
+Karimnagar, Jagtial Locality,<br>
+Jagtial
+</p>
+
+<br>
+
+<a href="https://www.google.com/maps/search/?api=1&query=Padmanayak+Function+Hall+Jagtial" target="_blank" class="btn">
+Open in Maps
+</a>
+
+<a href="https://wa.me/9014165812?text=Hi%20I%20want%20to%20order%20food%20from%20Palleturu%20Garden%20Restaurant" class="whatsapp" target="_blank">
+Order on WhatsApp
+</a>
+
+</section>
+
+</div>
+
+</body>
+</html>
